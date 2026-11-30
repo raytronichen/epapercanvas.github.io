@@ -1,6 +1,6 @@
 ---
 layout: post
-title: One Album, Every Frame: Introducing Smart Photo Fit for InkJoy
+title: "One Album, Every Frame: Introducing Smart Photo Fit for InkJoy"
 date: 2026-11-30
 lang: en
 ref: smart-photo-fit

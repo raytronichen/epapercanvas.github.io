@@ -1,6 +1,6 @@
 # Site settings
-title: ePaper Canvas â€?Product Stories and Updates â€?The Story Behind Color Eink Frame
-description: Discover product features, updates, and user stories of InkJoy and its mission to create the most beautiful full-color ePaper frame. From Spectraâ„?6 technology to color calibration, discover how ePaper display evolves beyond limits.
+title: ePaper Canvas â€” Product Stories and Updates
+description: Discover InkJoy product features, updates, and user stories, and see how full-color ePaper frames bring photos and art into everyday spaces.
 author: Raytronics
 email: your-email@example.com
 url: https://www.epapercanvas.com
@@ -17,7 +17,7 @@ lang_names:
 sections:
   tech:
     name: Tech
-    name_zh: æŠ€æœ?
+    name_zh: æŠ€æœ¯
     url: /tech
     domain: www.einkframe.com
     description: Technology insights and technical discussions about ePaper displays
